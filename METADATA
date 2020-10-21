@@ -1,0 +1,19 @@
+name: "standback"
+description: "New standard library, old compiler."
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/standback"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/standback/standback-0.2.11.crate"
+  }
+  version: "0.2.11"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2020
+    month: 10
+    day: 21
+  }
+}
